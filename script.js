@@ -35,6 +35,7 @@ document.addEventListener("DOMContentLoaded", () => {
       isPlaying = false;
       updateMusicUI();
     } else {
+      bgmusic.load();
       bgMusic.play().then(() => {
         isPlaying = true;
         updateMusicUI();
