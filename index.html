@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Vasanth Kumar T. &amp; Chaithanya — Wedding Invitation</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Great+Vibes&family=Montserrat:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Landing Wax Seal Screen -->
+  <section id="cover-screen" class="cover-screen" aria-label="Invitation Cover">
+    <div class="cover-inner">
+      <p class="eyebrow">YOU ARE INVITED</p>
+      <h1 class="script-names">
+        <span>Vasanth</span>
+        <span class="ampersand">&amp;</span>
+        <span>Chaithanya</span>
+      </h1>
+      <button id="open-seal-btn" class="wax-seal" aria-label="Tap to open invitation">
+        <span>V&amp;C</span>
+      </button>
+      <p class="tap-hint">TAP TO OPEN</p>
+    </div>
+  </section>
+
+  <!-- Main Invitation Content -->
+  <main id="invitation-content" class="invitation-content hidden">
+    <!-- Hero Card -->
+    <section class="card hero-card">
+      <p class="blessing-line">&#8214; With the divine blessings of Lord Murugan &#8214;</p>
+      <p class="eyebrow">TOGETHER WITH THEIR FAMILIES</p>
+      <h2 class="script-names">
+        <span>Vasanth</span>
+        <span class="ampersand">&amp;</span>
+        <span>Chaithanya</span>
+      </h2>
+
+      <div class="arch-photo-frame">
+        <!-- Place your couple photo at assets/couple.jpg -->
+        <img src="assets/couple.jpg" alt="Vasanth and Chaithanya" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
+        <div class="photo-placeholder">
+          <span>Place your couple photo at<br /><strong>assets/couple.jpg</strong></span>
+        </div>
+      </div>
+
+      <p class="italic-lead">
+        We cordially invite you and your family to celebrate the wedding of our beloved couple.
+      </p>
+
+      <a href="#couple-section" class="primary-btn">OPEN INVITATION &#9825;</a>
+    </section>
+
+    <!-- Couple Details -->
+    <section id="couple-section" class="card section-block">
+      <div class="ornament">&#10022; &#10086; &#10022;</div>
+      <p class="eyebrow">WITH THE BLESSINGS OF LORD MURUGAN</p>
+      <h3 class="section-script">A joyful beginning</h3>
+      <p class="body-italic">
+        We cordially invite your esteemed presence and blessings with family on the auspicious occasion of the marriage of
+      </p>
+
+      <div class="person-block">
+        <h4 class="person-name">Vasanth Kumar T.</h4>
+      </div>
+
+      <div class="heart-divider">&#9825;</div>
+
+      <div class="person-block">
+        <h4 class="person-name">Chaithanya</h4>
+      </div>
+
+      <div class="gold-rule"></div>
+
+      <p class="body-italic">
+        Your presence and blessings will make our celebration truly special and memorable.
+      </p>
+    </section>
+
+    <!-- Scratch to Discover -->
+    <section class="card section-block">
+      <p class="eyebrow">A LITTLE SURPRISE</p>
+      <h3 class="section-script">Scratch to discover the date</h3>
+      <p class="body-regular">Use your finger or mouse to reveal the special day.</p>
+
+      <div class="scratch-wrapper">
+        <div class="scratch-card">
+          <div class="scratch-reveal">
+            <span class="eyebrow">SAVE THE DATE</span>
+            <strong>11 December 2026</strong>
+            <span>6:00 AM &ndash; 7:30 AM</span>
+          </div>
+          <canvas id="scratch-canvas"></canvas>
+        </div>
+        <p class="scratch-caption">Gently scratch away the gold layer &#10022;</p>
+      </div>
+    </section>
+
+    <!-- Save the Dates -->
+    <section class="card section-block">
+      <p class="eyebrow">SAVE THE DATES</p>
+      <h3 class="section-script">Wedding celebrations</h3>
+
+      <div class="date-box">
+        <span class="eyebrow">THURSDAY</span>
+        <div class="big-date">10</div>
+        <div class="month-year">December 2026</div>
+        <div class="event-label">Reception</div>
+        <div class="time-label">7:00 PM onwards</div>
+      </div>
+
+      <div class="date-box">
+        <span class="eyebrow">FRIDAY</span>
+        <div class="big-date">11</div>
+        <div class="month-year">December 2026</div>
+        <div class="event-label">Wedding Muhurtam</div>
+        <div class="time-label">6:00 AM &ndash; 7:30 AM</div>
+      </div>
+    </section>
+
+    <!-- Countdowns -->
+    <section class="card section-block">
+      <p class="eyebrow">COUNTDOWN TO RECEPTION</p>
+      <div class="countdown-grid" data-target="2026-12-10T19:00:00+05:30">
+        <div class="count-box"><span class="num days">00</span><span class="unit">DAYS</span></div>
+        <div class="count-box"><span class="num hours">00</span><span class="unit">HOURS</span></div>
+        <div class="count-box"><span class="num minutes">00</span><span class="unit">MINUTES</span></div>
+        <div class="count-box"><span class="num seconds">00</span><span class="unit">SECONDS</span></div>
+      </div>
+      <p class="caption-note">Until the celebration begins &middot; Indian Standard Time</p>
+
+      <p class="eyebrow mt-lg">COUNTDOWN TO MUHURTAM</p>
+      <div class="countdown-grid" data-target="2026-12-11T06:00:00+05:30">
+        <div class="count-box"><span class="num days">00</span><span class="unit">DAYS</span></div>
+        <div class="count-box"><span class="num hours">00</span><span class="unit">HOURS</span></div>
+        <div class="count-box"><span class="num minutes">00</span><span class="unit">MINUTES</span></div>
+        <div class="count-box"><span class="num seconds">00</span><span class="unit">SECONDS</span></div>
+      </div>
+      <p class="caption-note">Until the wedding ceremony &middot; Indian Standard Time</p>
+    </section>
+
+    <!-- Events & Venues -->
+    <section class="card section-block">
+      <p class="eyebrow">JOIN US FOR THE CELEBRATIONS</p>
+      <h3 class="section-script">Events &amp; venues</h3>
+
+      <div class="event-detail-box">
+        <span class="eyebrow">01 &middot; THURSDAY</span>
+        <h4>Reception</h4>
+        <p>10 December 2026</p>
+        <p>7:00 PM onwards</p>
+        <p class="venue-sub">Sri Mahavishnu Kalyana Mantapam, KGF</p>
+      </div>
+
+      <div class="event-detail-box">
+        <span class="eyebrow">02 &middot; FRIDAY</span>
+        <h4>Muhurtam</h4>
+        <p>11 December 2026</p>
+        <p>6:00 AM to 7:30 AM</p>
+        <p class="venue-sub">Sri Mahavishnu Kalyana Mantapam, KGF</p>
+      </div>
+
+      <div class="venue-box">
+        <div class="ornament">&#10023;</div>
+        <p class="eyebrow">THE WEDDING VENUE</p>
+        <h4>Sri Mahavishnu Kalyana Mantapam</h4>
+        <p class="address">
+          Paranda Hall Main Road,<br />
+          Robertsonpet, KGF &ndash; 563122
+        </p>
+        <a
+          class="outline-btn"
+          href="https://maps.google.com/?q=Mahavishnu+Kalyana+Mantapa+KGF"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          GET DIRECTIONS &#8599;
+        </a>
+      </div>
+
+      <div class="contact-box">
+        <p class="eyebrow">FOR QUERIES &amp; ASSISTANCE</p>
+        <p class="contact-name">Vasanth</p>
+        <a class="contact-link" href="tel:+919066181685">+91 90661 81685</a>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer-block">
+      <div class="ornament">&#10023; &#10022; &#10023;</div>
+      <p class="eyebrow">WITH LOVE</p>
+      <h3 class="section-script">Family &amp; Friends</h3>
+    </footer>
+  </main>
+
+  <!-- Floating Controls -->
+  <button id="scroll-top-btn" class="floating-btn floating-left hidden" aria-label="Scroll to top">&#8593;</button>
+  <button id="music-toggle-btn" class="floating-btn floating-right hidden" aria-label="Toggle background music">
+    &#9835; <span id="music-label">Play music</span>
+  </button>
+
+  <!-- Optional background audio: add assets/music.mp3 to enable -->
+  <audio id="bg-music" loop preload="none">
+    <source src="assets/music.mp3" type="audio/mpeg" />
+  </audio>
+
+  <script src="script.js"></script>
+</body>
+</html>

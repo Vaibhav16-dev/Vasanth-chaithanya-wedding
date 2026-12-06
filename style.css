@@ -1,0 +1,442 @@
+:root {
+  --bg-cream: #f6ead4;
+  --bg-card: #fbf3e4;
+  --maroon: #6e0d25;
+  --maroon-dark: #4f0819;
+  --gold: #b89558;
+  --gold-border: rgba(184, 149, 88, 0.45);
+  --text-dark: #3b2d23;
+  --text-muted: #7a6652;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: radial-gradient(circle at center, #fbf2e1 0%, var(--bg-cream) 100%);
+  color: var(--text-dark);
+  font-family: "Cormorant Garamond", Georgia, serif;
+  line-height: 1.55;
+  min-height: 100vh;
+  padding-bottom: 5.5rem;
+}
+
+.hidden {
+  display: none !important;
+}
+
+/* Cover Screen */
+.cover-screen {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 2rem 1.25rem;
+}
+
+.eyebrow {
+  font-family: "Montserrat", sans-serif;
+  font-size: 0.7rem;
+  letter-spacing: 0.24em;
+  color: var(--text-muted);
+  text-transform: uppercase;
+}
+
+.script-names {
+  font-family: "Great Vibes", cursive;
+  font-weight: 400;
+  font-size: clamp(2.8rem, 9vw, 4rem);
+  color: var(--maroon);
+  line-height: 1.15;
+  margin: 0.75rem 0 1.5rem;
+}
+
+.script-names span {
+  display: block;
+}
+
+.script-names .ampersand {
+  font-family: "Cormorant Garamond", serif;
+  font-style: italic;
+  font-size: 1.5rem;
+  color: var(--gold);
+  margin: 0.2rem 0;
+}
+
+.wax-seal {
+  width: 112px;
+  height: 112px;
+  border-radius: 50%;
+  border: 2px solid rgba(255, 255, 255, 0.22);
+  background: radial-gradient(circle at 35% 30%, #8a1432, var(--maroon) 65%, var(--maroon-dark));
+  color: #fff8ee;
+  font-family: "Cormorant Garamond", serif;
+  font-style: italic;
+  font-size: 1.75rem;
+  cursor: pointer;
+  box-shadow: 0 10px 24px rgba(79, 8, 25, 0.28);
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+  margin: 0.5rem auto 1.25rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.wax-seal:hover,
+.wax-seal:focus-visible {
+  transform: scale(1.05);
+  box-shadow: 0 14px 28px rgba(79, 8, 25, 0.35);
+}
+
+.tap-hint {
+  font-family: "Montserrat", sans-serif;
+  font-size: 0.68rem;
+  letter-spacing: 0.26em;
+  color: var(--text-muted);
+}
+
+/* Main Container */
+.invitation-content {
+  max-width: 480px;
+  margin: 0 auto;
+  padding: 1rem 0.9rem 2rem;
+}
+
+.card {
+  background: var(--bg-card);
+  border: 1px solid var(--gold-border);
+  padding: 2rem 1.35rem;
+  margin-bottom: 1.25rem;
+  text-align: center;
+}
+
+.blessing-line {
+  font-style: italic;
+  font-size: 0.98rem;
+  color: var(--text-dark);
+  margin-bottom: 1.4rem;
+}
+
+/* Arch Couple Frame */
+.arch-photo-frame {
+  width: 100%;
+  max-width: 290px;
+  aspect-ratio: 3 / 4;
+  margin: 0 auto 1.5rem;
+  border-radius: 160px 160px 8px 8px;
+  border: 4px solid #fffdf9;
+  box-shadow: 0 8px 22px rgba(59, 45, 35, 0.12);
+  overflow: hidden;
+  background: #efe0c4;
+  position: relative;
+}
+
+.arch-photo-frame img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.photo-placeholder {
+  display: none;
+  width: 100%;
+  height: 100%;
+  align-items: center;
+  justify-content: center;
+  padding: 1.25rem;
+  font-size: 0.95rem;
+  color: var(--text-muted);
+  text-align: center;
+}
+
+.italic-lead,
+.body-italic {
+  font-style: italic;
+  font-size: 1.12rem;
+  color: var(--text-dark);
+  max-width: 34ch;
+  margin: 0 auto 1.5rem;
+}
+
+.body-regular {
+  font-size: 1.05rem;
+  color: var(--text-dark);
+  margin-bottom: 1.25rem;
+}
+
+.primary-btn {
+  display: inline-block;
+  background: var(--maroon);
+  color: #fff8ee;
+  text-decoration: none;
+  font-family: "Montserrat", sans-serif;
+  font-size: 0.72rem;
+  letter-spacing: 0.2em;
+  padding: 0.95rem 1.75rem;
+  border-radius: 2px;
+  transition: background 0.2s ease;
+}
+
+.primary-btn:hover {
+  background: var(--maroon-dark);
+}
+
+/* Section Typography */
+.ornament {
+  color: var(--gold);
+  letter-spacing: 0.35em;
+  font-size: 0.9rem;
+  margin-bottom: 0.65rem;
+}
+
+.section-script {
+  font-family: "Great Vibes", cursive;
+  font-weight: 400;
+  font-size: 2.35rem;
+  color: var(--text-dark);
+  margin: 0.35rem 0 1rem;
+}
+
+.person-block {
+  margin: 1rem 0;
+}
+
+.person-name {
+  font-family: "Great Vibes", cursive;
+  font-weight: 400;
+  font-size: 2.25rem;
+  color: var(--maroon);
+}
+
+.heart-divider {
+  color: var(--gold);
+  font-size: 1.15rem;
+  margin: 0.5rem 0;
+}
+
+.gold-rule {
+  width: 65%;
+  height: 1px;
+  background: linear-gradient(90deg, transparent, var(--gold), transparent);
+  margin: 1.5rem auto;
+}
+
+/* Scratch Card */
+.scratch-wrapper {
+  border: 1px solid var(--gold-border);
+  padding: 1rem;
+  background: var(--bg-cream);
+}
+
+.scratch-card {
+  position: relative;
+  width: 100%;
+  height: 155px;
+  overflow: hidden;
+  border: 1px solid var(--gold-border);
+}
+
+.scratch-reveal {
+  width: 100%;
+  height: 100%;
+  background: #fffaf0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 0.3rem;
+}
+
+.scratch-reveal strong {
+  font-size: 1.55rem;
+  color: var(--maroon);
+}
+
+#scratch-canvas {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  cursor: pointer;
+  touch-action: none;
+}
+
+.scratch-caption {
+  font-size: 0.9rem;
+  color: var(--text-muted);
+  margin-top: 0.75rem;
+}
+
+/* Date Boxes */
+.date-box,
+.event-detail-box,
+.venue-box {
+  border: 1px solid var(--gold-border);
+  background: var(--bg-cream);
+  padding: 1.4rem 1rem;
+  margin-top: 1rem;
+}
+
+.big-date {
+  font-size: 2.4rem;
+  color: var(--maroon);
+  line-height: 1.1;
+  margin: 0.35rem 0 0.15rem;
+}
+
+.month-year {
+  font-size: 1.25rem;
+  font-weight: 500;
+}
+
+.event-label {
+  font-size: 1.12rem;
+  color: var(--text-muted);
+  margin-top: 0.35rem;
+}
+
+.time-label {
+  font-size: 1rem;
+  color: var(--text-muted);
+}
+
+/* Countdowns */
+.mt-lg {
+  margin-top: 2rem;
+}
+
+.countdown-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 0.55rem;
+  margin: 0.9rem 0 0.6rem;
+}
+
+.count-box {
+  border: 1px solid var(--gold-border);
+  background: var(--bg-cream);
+  padding: 0.85rem 0.25rem;
+}
+
+.count-box .num {
+  display: block;
+  font-size: 1.45rem;
+  color: var(--text-dark);
+}
+
+.count-box .unit {
+  font-family: "Montserrat", sans-serif;
+  font-size: 0.58rem;
+  letter-spacing: 0.12em;
+  color: var(--text-muted);
+}
+
+.caption-note {
+  font-size: 0.92rem;
+  color: var(--text-muted);
+}
+
+/* Events & Venue */
+.event-detail-box {
+  text-align: left;
+  padding: 1.35rem 1.25rem;
+}
+
+.event-detail-box h4,
+.venue-box h4 {
+  font-size: 1.45rem;
+  font-weight: 500;
+  margin: 0.3rem 0;
+}
+
+.venue-sub {
+  color: var(--text-muted);
+  margin-top: 0.25rem;
+}
+
+.address {
+  font-size: 1.05rem;
+  color: var(--text-muted);
+  margin: 0.5rem 0 1.2rem;
+}
+
+.outline-btn {
+  display: inline-block;
+  border: 1px solid var(--gold);
+  color: var(--text-dark);
+  text-decoration: none;
+  font-family: "Montserrat", sans-serif;
+  font-size: 0.68rem;
+  letter-spacing: 0.18em;
+  padding: 0.75rem 1.35rem;
+  background: var(--bg-card);
+}
+
+.outline-btn:hover {
+  background: #efe0c4;
+}
+
+.contact-box {
+  border-top: 1px solid var(--gold-border);
+  margin-top: 1.5rem;
+  padding-top: 1.35rem;
+}
+
+.contact-name {
+  font-size: 1.2rem;
+  margin-top: 0.35rem;
+}
+
+.contact-link {
+  display: inline-block;
+  margin-top: 0.2rem;
+  color: var(--maroon);
+  text-decoration: none;
+  font-size: 1.15rem;
+  font-weight: 500;
+}
+
+.contact-link:hover {
+  text-decoration: underline;
+}
+
+.footer-block {
+  text-align: center;
+  padding: 1.5rem 1rem 1rem;
+}
+
+/* Floating Controls */
+.floating-btn {
+  position: fixed;
+  bottom: 1rem;
+  z-index: 50;
+  border: 1px solid var(--gold-border);
+  background: rgba(251, 243, 228, 0.95);
+  color: var(--text-dark);
+  box-shadow: 0 4px 14px rgba(59, 45, 35, 0.14);
+  cursor: pointer;
+  font-family: "Cormorant Garamond", serif;
+  font-size: 0.95rem;
+}
+
+.floating-left {
+  left: 1rem;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+}
+
+.floating-right {
+  right: 1rem;
+  padding: 0.55rem 1rem;
+  border-radius: 999px;
+}
