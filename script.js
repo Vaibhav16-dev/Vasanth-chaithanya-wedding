@@ -29,21 +29,24 @@ document.addEventListener("DOMContentLoaded", () => {
     });
   });
 
-  musicToggleBtn.addEventListener("click", () => {
-    if (isPlaying) {
-      bgMusic.pause();
+  musicToggleBtn.addEventListener("click", async () => {
+  if (isPlaying) {
+    bgMusic.pause();
+    isPlaying = false;
+    updateMusicUI();
+  } else {
+    try {
+      bgMusic.load();
+      await bgMusic.play();
+      isPlaying = true;
+      updateMusicUI();
+    } catch (err) {
       isPlaying = false;
       updateMusicUI();
-    } else {
-      bgmusic.load();
-      bgMusic.play().then(() => {
-        isPlaying = true;
-        updateMusicUI();
-      }).catch(() => {
-        alert("Add an MP3 file at assets/music.mp3 to enable background music.");
-      });
+      alert("Music could not play. Check that assets/music.mp3 is a valid MP3 file.");
     }
-  });
+  }
+});
 
   scrollTopBtn.addEventListener("click", () => {
     window.scrollTo({ top: 0, behavior: "smooth" });
